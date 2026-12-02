@@ -2,11 +2,7 @@
 
 **Multi-Locus Sequence Identity Network Identification** — a biological identification system that assigns a query individual to a reference group (*clique group*) using a group-specific identity threshold derived from multiple loci.
 
-This repository contains the program (`MLSI-netID.py`) and all datasets used in:
-
-> Nozawa S, Watanabe K. MLSI-netID: a multi-locus sequence similarity-network based biological identification system. *PLOS ONE* (submitted).
-
-Archived version: [DOI: 10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX) <!-- TODO: replace after the first Zenodo release -->
+This repository contains the program (`MLSI-netID.py`) and the datasets used to evaluate it on five fungal groups.
 
 ---
 
@@ -141,9 +137,9 @@ Each run creates a new folder, `results_YYYYMMDD_HHMMSS/`, so earlier results ar
 | `alignments/concatenated_partitions.txt` | Locus boundaries in the concatenated alignment (RAxML / IQ-TREE partition format) |
 | `data_consistency_warnings.txt` | Created only if sequence IDs in the tag file and FASTA files do not match |
 
-## Datasets used in the paper
+## Example datasets
 
-The `datasets/` folder contains the five reference datasets and the 20 query strains (four per dataset) analyzed in the paper, together with the output of each run.
+The `datasets/` folder contains the five reference datasets and the 20 query strains (four per dataset) used to evaluate MLSI-netID, together with the output of each run.
 
 ```
 MLSI-netID/
@@ -180,21 +176,13 @@ datasets/<Dataset>/
 | `Penicillium` | *Penicillium* section *Exilicaulis* | CAM, RPB2, TUB | 96 strains, 51 species (52 clique groups) | `CBS135118`, `CN180I6`, `CV0943`, `DAOMC226439` |
 | `Pestalotiopsis` | *Pestalotiopsis* | ITS, TEF, TUB | 150 strains, 79 species (79 clique groups) | `LB61-2`, `PbA`, `TAP18N010`, `TAP18N011` |
 
-In the paper, the CHS and HIS loci of *Colletotrichum* are referred to as CHS-1 and HIS3.
+For *Colletotrichum*, CHS and HIS denote the chitin synthase 1 (CHS-1) and histone H3 (HIS3) genes.
 
 ### Reproducing a result
 
 1. Run `python MLSI-netID.py` from the top folder of this repository.
 2. When prompted, give `datasets/<Dataset>/reference/tag.txt`, the number of loci, and, for each locus, its name (as in the table above), `reference/ref<LOCUS>.fasta`, and `queries/<Strain>/query<LOCUS>.fasta`.
 3. Compare the new `results_YYYYMMDD_HHMMSS/` folder with `datasets/<Dataset>/results/<Strain>/`. The identity values and the classification should be the same. (Results can differ slightly if a different MAFFT version produces a different alignment.)
-
-GenBank accession numbers of all reference sequences are listed in S1 Table of the paper.
-
-## Citation
-
-If you use MLSI-netID, please cite:
-
-> Nozawa S, Watanabe K. MLSI-netID: a multi-locus sequence similarity-network based biological identification system. *PLOS ONE* (submitted). <!-- TODO: update with volume, pages and DOI after publication -->
 
 ## License
 
