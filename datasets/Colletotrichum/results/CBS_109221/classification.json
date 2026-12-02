@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "CBS_109221",
+    "best_match_id": "lupini_CBS_109219",
+    "best_identity_pct": 100.0,
+    "best_match_group": "lupini",
+    "group_min_identity_pct": 99.6416,
+    "assigned_group": "lupini",
+    "note": "Identical (100%) to reference lupini_CBS_109219.",
+    "top_matches": [
+      {
+        "id": "lupini_CBS_109219",
+        "identity_pct": 100.0,
+        "group": "lupini"
+      },
+      {
+        "id": "lupini_CBS_129944",
+        "identity_pct": 99.9691,
+        "group": "lupini"
+      },
+      {
+        "id": "lupini_CBS_485.97",
+        "identity_pct": 99.9323,
+        "group": "lupini"
+      }
+    ]
+  }
+]

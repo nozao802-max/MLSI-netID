@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "TAP24N107",
+    "best_match_id": "sphaerica_LC2839",
+    "best_identity_pct": 99.0456,
+    "best_match_group": "sphaerica",
+    "group_min_identity_pct": 99.8264,
+    "assigned_group": "no group",
+    "note": "Identity 99.0456% is below sphaerica's intra-group minimum (99.8264% if available). Recommend confirming with phylogenetic analysis.",
+    "top_matches": [
+      {
+        "id": "sphaerica_LC2839",
+        "identity_pct": 99.0456,
+        "group": "sphaerica"
+      },
+      {
+        "id": "sphaerica_LC2840",
+        "identity_pct": 98.872,
+        "group": "sphaerica"
+      },
+      {
+        "id": "brasiliensis_CMM_1217",
+        "identity_pct": 92.926,
+        "group": "brasiliensis"
+      }
+    ]
+  }
+]

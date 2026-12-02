@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "CV0943",
+    "best_match_id": "silybi_CBS_147777*",
+    "best_identity_pct": 98.0634,
+    "best_match_group": "silybi",
+    "group_min_identity_pct": null,
+    "assigned_group": "unassigned (singleton reference)",
+    "note": "Closest reference silybi_CBS_147777* belongs to a group with only one member, so no intra-group threshold is available; treat with caution.",
+    "top_matches": [
+      {
+        "id": "silybi_CBS_147777*",
+        "identity_pct": 98.0634,
+        "group": "silybi"
+      },
+      {
+        "id": "allaniae_BRIP_74886a*",
+        "identity_pct": 97.9537,
+        "group": "allaniae"
+      },
+      {
+        "id": "allaniae_BRIP_74899",
+        "identity_pct": 97.8469,
+        "group": "allaniae"
+      }
+    ]
+  }
+]

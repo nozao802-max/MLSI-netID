@@ -1,0 +1,214 @@
+Group: allaniae
+Sequence 1: allaniae_BRIP_74886a*
+Sequence 2: allaniae_BRIP_74899
+Lowest Identity Percentage in this group: 99.8932%
+
+Group: allsoppiae
+Sequence 1: allsoppiae_CBS_138943*
+Sequence 2: allsoppiae_CBS_138945
+Lowest Identity Percentage in this group: 99.5590%
+
+Group: anthracinoglaciei
+Sequence 1: anthracinoglaciei_EXF-11240
+Sequence 2: anthracinoglaciei_EXF-11241
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: ausonanum
+Pairs: No pairs found. Only one member: ausonanum_FMR_16948*
+
+Group: barbosae
+Sequence 1: barbosae_URM_7705*
+Sequence 2: barbosae_URM_7824
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: cerradense
+Sequence 1: cerradense_UB23977*
+Sequence 2: cerradense_DCFS6b
+Lowest Identity Percentage in this group: 99.1935%
+
+Group: claroviride
+Sequence 1: claroviride_CMW_56197*
+Sequence 2: claroviride_CMW_56198
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: doidgeae
+Sequence 1: doidgeae_CBS_138947*
+Sequence 2: doidgeae_CBS_138948
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: donggangicum
+Pairs: No pairs found. Only one member: donggangicum_AS_3.15900*
+
+Group: eickerii
+Sequence 1: eickerii_CBS_138939*
+Sequence 2: eickerii_CBS_138940
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: elizabethiae
+Pairs: No pairs found. Only one member: elizabethiae_NRRL_917
+
+Group: ezekielii
+Sequence 1: ezekielii_CBS_149115*
+Sequence 2: ezekielii_CBS_149114
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: ferraniaense
+Sequence 1: ferraniaense_CBS_147594
+Sequence 2: ferraniaense_CBS_147595*
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: fusiforme
+Pairs: No pairs found. Only one member: fusiforme_CBS_250.66*
+
+Group: guarroi
+Pairs: No pairs found. Only one member: guarroi_FMR_17747*
+
+Group: hepuense_1
+Pairs: No pairs found. Only one member: hepuense_AS_3.16039*
+
+Group: hepuense_2
+Pairs: No pairs found. Only one member: hepuense_AS_3.16040
+
+Group: jiaozhouwanicum
+Sequence 1: jiaozhouwanicum_AS_3.16027
+Sequence 2: jiaozhouwanicum_AS_3.16038*
+Lowest Identity Percentage in this group: 99.7661%
+
+Group: kalander
+Sequence 1: kalander_CMW_56204
+Sequence 2: kalander_CMW_56390
+Lowest Identity Percentage in this group: 99.4402%
+
+Group: krskae
+Pairs: No pairs found. Only one member: krskae_CBS_147776*
+
+Group: longiconidiophorum
+Sequence 1: longiconidiophorum_CBS_141831*
+Sequence 2: longiconidiophorum_DTO_092-C6
+Lowest Identity Percentage in this group: 99.7644%
+
+Group: mattheeae
+Sequence 1: mattheeae_CMW_56195
+Sequence 2: mattheeae_CMW_56388*
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: melanosporum
+Pairs: No pairs found. Only one member: melanosporum_CBS_146938*
+
+Group: michoacanense
+Pairs: No pairs found. Only one member: michoacanense_FMR_17612*
+
+Group: neoherquei
+Pairs: No pairs found. Only one member: neoherquei_CBS_148692*
+
+Group: newtonturnerae
+Pairs: No pairs found. Only one member: newtonturnerae_BRIP_74909a*
+
+Group: nordestinense
+Sequence 1: nordestinense_CBS_564.85
+Sequence 2: nordestinense_URM_8423*
+Lowest Identity Percentage in this group: 99.9048%
+
+Group: outeniquaense
+Pairs: No pairs found. Only one member: outeniquaense_CMW_56387*
+
+Group: poederi
+Sequence 1: poederi_CBS_147622*
+Sequence 2: poederi_CBS_147623
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: pole-evansii
+Pairs: No pairs found. Only one member: pole-evansii_CBS_138946*
+
+Group: rotoruae
+Pairs: No pairs found. Only one member: rotoruae_CBS_145838*
+
+Group: saanichanum
+Pairs: No pairs found. Only one member: saanichanum_DAOMC_251850*
+
+Group: sanjayi
+Sequence 1: sanjayi_NFCCI_5017*
+Sequence 2: sanjayi_NFCCI_5018
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: scottii
+Sequence 1: scottii_CBS_138937
+Sequence 2: scottii_IBT_31910
+Lowest Identity Percentage in this group: 99.1237%
+
+Group: setosum
+Sequence 1: setosum_CBS_576.70
+Sequence 2: setosum_PPRI_6371
+Lowest Identity Percentage in this group: 99.9042%
+
+Group: sexuale
+Pairs: No pairs found. Only one member: sexuale_CBS_146939*
+
+Group: siccitolerans
+Pairs: No pairs found. Only one member: siccitolerans_FMR_17381*
+
+Group: sicoris
+Pairs: No pairs found. Only one member: sicoris_FMR_18076*
+
+Group: silybi
+Pairs: No pairs found. Only one member: silybi_CBS_147777*
+
+Group: soli
+Pairs: No pairs found. Only one member: soli_KUMCC_18-0202*
+
+Group: stangiae
+Pairs: No pairs found. Only one member: stangiae_URM_8347*
+
+Group: subfuscum
+Sequence 1: subfuscum_CMW_56196*
+Sequence 2: subfuscum_CN_014A6
+Lowest Identity Percentage in this group: 99.9037%
+
+Group: submersum
+Pairs: No pairs found. Only one member: submersum_FMR_17140*
+
+Group: taurinense
+Pairs: No pairs found. Only one member: taurinense_CBS_145672*
+
+Group: ucsense
+Pairs: No pairs found. Only one member: ucsense_CBS_146492*
+
+Group: ulleungdoense
+Sequence 1: ulleungdoense_KACC_48990*
+Sequence 2: ulleungdoense_KACC_48991
+Lowest Identity Percentage in this group: 99.8830%
+
+Group: umkhoba
+Sequence 1: umkhoba_CMW_56199
+Sequence 2: umkhoba_CMW_56200*
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: uttarakhandense
+Sequence 1: uttarakhandense_NFCCI_4808
+Sequence 2: uttarakhandense_NFCCI_4809
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: vaccaeorum
+Sequence 1: vaccaeorum_SGS32S_105
+Sequence 2: vaccaeorum_CBS_135119
+Lowest Identity Percentage in this group: 97.9578%
+
+Group: vallebormidaense
+Pairs: No pairs found. Only one member: vallebormidaense_CBS_147064*
+
+Group: vietnamense
+Pairs: No pairs found. Only one member: vietnamense_VTCC_930029*
+
+Group: xyleborini
+Pairs: No pairs found. Only one member: xyleborini_CMW_56800*
+
+
+Highest Identity Percentages for each query sequence:
+
+/////////////Result of CN180I6///////////////
+Query Sequence: CN180I6
+The closest Sequence: scottii_CBS_138937
+Identity Percentage: 99.8830%
+Group of the closest sequence: scottii
+Group name that CN180I6 belongs to: scottii
+If the query does not belong to a group (no group), please confirm phylogenetic relationships through phylogenetic analysis.

@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "PH22-981",
+    "best_match_id": "fabacearum_CBS144742",
+    "best_identity_pct": 99.8833,
+    "best_match_group": "fabacearum",
+    "group_min_identity_pct": 99.864,
+    "assigned_group": "fabacearum",
+    "note": "Identity 99.8833% is within fabacearum's intra-group range (min 99.8640%).",
+    "top_matches": [
+      {
+        "id": "fabacearum_CBS144742",
+        "identity_pct": 99.8833,
+        "group": "fabacearum"
+      },
+      {
+        "id": "fabacearum_CBS144743",
+        "identity_pct": 99.8596,
+        "group": "fabacearum"
+      },
+      {
+        "id": "fabacearum_CBS144744",
+        "identity_pct": 99.8596,
+        "group": "fabacearum"
+      }
+    ]
+  }
+]

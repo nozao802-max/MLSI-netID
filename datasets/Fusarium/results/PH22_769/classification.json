@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "PH22_769",
+    "best_match_id": "elaeidis_CBS217.49",
+    "best_identity_pct": 99.8596,
+    "best_match_group": "elaeidis",
+    "group_min_identity_pct": 100.0,
+    "assigned_group": "no group",
+    "note": "Identity 99.8596% is below elaeidis's intra-group minimum (100.0000% if available). Recommend confirming with phylogenetic analysis.",
+    "top_matches": [
+      {
+        "id": "elaeidis_CBS217.49",
+        "identity_pct": 99.8596,
+        "group": "elaeidis"
+      },
+      {
+        "id": "elaeidis_CBS218.49",
+        "identity_pct": 99.8596,
+        "group": "elaeidis"
+      },
+      {
+        "id": "elaeidis_CBS255.52",
+        "identity_pct": 99.8596,
+        "group": "elaeidis"
+      }
+    ]
+  }
+]

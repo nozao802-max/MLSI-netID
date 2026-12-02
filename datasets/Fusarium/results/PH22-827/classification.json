@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "PH22-827",
+    "best_match_id": "odoratissimum_PH22-985",
+    "best_identity_pct": 99.9453,
+    "best_match_group": "odoratissimum",
+    "group_min_identity_pct": 99.6973,
+    "assigned_group": "odoratissimum",
+    "note": "Identity 99.9453% is within odoratissimum's intra-group range (min 99.6973%).",
+    "top_matches": [
+      {
+        "id": "odoratissimum_PH22-985",
+        "identity_pct": 99.9453,
+        "group": "odoratissimum"
+      },
+      {
+        "id": "odoratissimum_CBS102030",
+        "identity_pct": 99.8598,
+        "group": "odoratissimum"
+      },
+      {
+        "id": "odoratissimum_PH22-986",
+        "identity_pct": 99.8359,
+        "group": "odoratissimum"
+      }
+    ]
+  }
+]

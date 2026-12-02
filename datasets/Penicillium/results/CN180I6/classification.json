@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "CN180I6",
+    "best_match_id": "scottii_CBS_138937",
+    "best_identity_pct": 99.883,
+    "best_match_group": "scottii",
+    "group_min_identity_pct": 99.1237,
+    "assigned_group": "scottii",
+    "note": "Identity 99.8830% is within scottii's intra-group range (min 99.1237%).",
+    "top_matches": [
+      {
+        "id": "scottii_CBS_138937",
+        "identity_pct": 99.883,
+        "group": "scottii"
+      },
+      {
+        "id": "scottii_CBS_138941",
+        "identity_pct": 99.883,
+        "group": "scottii"
+      },
+      {
+        "id": "scottii_CBS_138951*",
+        "identity_pct": 99.6652,
+        "group": "scottii"
+      }
+    ]
+  }
+]

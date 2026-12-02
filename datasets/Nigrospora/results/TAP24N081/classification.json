@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "TAP24N081",
+    "best_match_id": "singularis_CGMCC_3.19334*",
+    "best_identity_pct": 99.7143,
+    "best_match_group": "singularis",
+    "group_min_identity_pct": 100.0,
+    "assigned_group": "no group",
+    "note": "Identity 99.7143% is below singularis's intra-group minimum (100.0000% if available). Recommend confirming with phylogenetic analysis.",
+    "top_matches": [
+      {
+        "id": "singularis_CGMCC_3.19334*",
+        "identity_pct": 99.7143,
+        "group": "singularis"
+      },
+      {
+        "id": "singularis_LC12068",
+        "identity_pct": 99.7143,
+        "group": "singularis"
+      },
+      {
+        "id": "camelliaesinensis_CGMCC_3.18125*",
+        "identity_pct": 99.537,
+        "group": "camelliae-sinensis"
+      }
+    ]
+  }
+]

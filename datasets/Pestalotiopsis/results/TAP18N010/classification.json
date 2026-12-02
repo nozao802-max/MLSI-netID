@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "TAP18N010",
+    "best_match_id": "telopeae_CBS_114137",
+    "best_identity_pct": 99.5229,
+    "best_match_group": "telopeae",
+    "group_min_identity_pct": 100.0,
+    "assigned_group": "no group",
+    "note": "Identity 99.5229% is below telopeae's intra-group minimum (100.0000% if available). Recommend confirming with phylogenetic analysis.",
+    "top_matches": [
+      {
+        "id": "telopeae_CBS_114137",
+        "identity_pct": 99.5229,
+        "group": "telopeae"
+      },
+      {
+        "id": "telopeae_CBS_114161",
+        "identity_pct": 99.5229,
+        "group": "telopeae"
+      },
+      {
+        "id": "kenyana_CBS_442.67",
+        "identity_pct": 99.0769,
+        "group": "kenyana+trachicarpicola"
+      }
+    ]
+  }
+]

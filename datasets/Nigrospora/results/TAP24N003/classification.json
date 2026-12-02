@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "TAP24N003",
+    "best_match_id": "lacticolonia_001",
+    "best_identity_pct": 99.9069,
+    "best_match_group": "lacticolonia",
+    "group_min_identity_pct": 99.4351,
+    "assigned_group": "lacticolonia",
+    "note": "Identity 99.9069% is within lacticolonia's intra-group range (min 99.4351%).",
+    "top_matches": [
+      {
+        "id": "lacticolonia_001",
+        "identity_pct": 99.9069,
+        "group": "lacticolonia"
+      },
+      {
+        "id": "lacticolonia_URM8713",
+        "identity_pct": 99.8138,
+        "group": "lacticolonia"
+      },
+      {
+        "id": "lacticolonia_CGMCC_3.18123*",
+        "identity_pct": 99.6219,
+        "group": "lacticolonia"
+      }
+    ]
+  }
+]

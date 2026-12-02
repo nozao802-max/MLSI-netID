@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "TAP24N249",
+    "best_match_id": "chinensis_CGMCC_3.18127*",
+    "best_identity_pct": 100.0,
+    "best_match_group": "chinensis",
+    "group_min_identity_pct": 99.8935,
+    "assigned_group": "chinensis",
+    "note": "Identical (100%) to reference chinensis_CGMCC_3.18127*.",
+    "top_matches": [
+      {
+        "id": "chinensis_CGMCC_3.18127*",
+        "identity_pct": 100.0,
+        "group": "chinensis"
+      },
+      {
+        "id": "chinensis_LC6851",
+        "identity_pct": 99.8935,
+        "group": "chinensis"
+      },
+      {
+        "id": "globospora_CGMCC_3.20539*",
+        "identity_pct": 85.7235,
+        "group": "globospora"
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "TAP19T014",
+    "best_match_id": "nagasakiense_TAP19T026",
+    "best_identity_pct": 99.3385,
+    "best_match_group": "nagasakiense",
+    "group_min_identity_pct": 98.987,
+    "assigned_group": "nagasakiense",
+    "note": "Identity 99.3385% is within nagasakiense's intra-group range (min 98.9870%).",
+    "top_matches": [
+      {
+        "id": "nagasakiense_TAP19T026",
+        "identity_pct": 99.3385,
+        "group": "nagasakiense"
+      },
+      {
+        "id": "nagasakiense_TAP19T021*",
+        "identity_pct": 99.0714,
+        "group": "nagasakiense"
+      },
+      {
+        "id": "nagasakiense_TAP19T010",
+        "identity_pct": 98.5635,
+        "group": "nagasakiense"
+      }
+    ]
+  }
+]

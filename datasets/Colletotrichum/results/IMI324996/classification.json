@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "IMI324996",
+    "best_match_id": "fioriniae_CBS_129932",
+    "best_identity_pct": 99.9543,
+    "best_match_group": "fioriniae",
+    "group_min_identity_pct": 99.1466,
+    "assigned_group": "fioriniae",
+    "note": "Identity 99.9543% is within fioriniae's intra-group range (min 99.1466%).",
+    "top_matches": [
+      {
+        "id": "fioriniae_CBS_129932",
+        "identity_pct": 99.9543,
+        "group": "fioriniae"
+      },
+      {
+        "id": "fioriniae_CBS_129941",
+        "identity_pct": 99.9235,
+        "group": "fioriniae"
+      },
+      {
+        "id": "fioriniae_CBS_129931",
+        "identity_pct": 99.8887,
+        "group": "fioriniae"
+      }
+    ]
+  }
+]

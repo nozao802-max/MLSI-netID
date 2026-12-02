@@ -1,0 +1,336 @@
+Group: abbreviata+portugalica
+Sequence 1: portugalica_LC4369
+Sequence 2: portugalica_LC4330
+Lowest Identity Percentage in this group: 99.2228%
+
+Group: adusta
+Sequence 1: adusta_ICPM_6088
+Sequence 2: adusta_MFLUCC_10-146
+Lowest Identity Percentage in this group: 99.8359%
+
+Group: aggestorum
+Sequence 1: aggestorum_LC6301
+Sequence 2: aggestorum_LC8186
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: anacardiacearum
+Pairs: No pairs found. Only one member: anacardiacearum_IFRDCC_2397
+
+Group: anhuiensis
+Pairs: No pairs found. Only one member: anhuiensis_CFCC_54791
+
+Group: aporosae-dioicae
+Sequence 1: aporosae-dioicae_SAUCC224004
+Sequence 2: aporosae-dioicae_SAUCC224005
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: arceuthobii
+Pairs: No pairs found. Only one member: arceuthobii_CBS_434.65
+
+Group: arengae
+Sequence 1: arrangae_CBS_331.92
+Sequence 2: arrangae_MFTU12
+Lowest Identity Percentage in this group: 98.4004%
+
+Group: australasiae
+Sequence 1: australasiae_CBS_114126
+Sequence 2: australasiae_CBS_114141
+Lowest Identity Percentage in this group: 99.8127%
+
+Group: australis
+Sequence 1: australis_CBS_111503
+Sequence 2: australis_CBS_114193
+Lowest Identity Percentage in this group: 99.9298%
+
+Group: biciliata
+Sequence 1: biciliata_CBS_236.38
+Sequence 2: biciliata_CBS_790.68
+Lowest Identity Percentage in this group: 99.6953%
+
+Group: brachiata
+Pairs: No pairs found. Only one member: brachiata_LC2988
+
+Group: camelliae
+Sequence 1: camelliae_CBS_443.62
+Sequence 2: camelliae_MFLUCC_12-0277
+Lowest Identity Percentage in this group: 99.7433%
+
+Group: chamaeropis
+Sequence 1: chamaeropis_CBS_113604
+Sequence 2: chamaeropis_CBS_186.71
+Lowest Identity Percentage in this group: 99.9058%
+
+Group: clavata
+Pairs: No pairs found. Only one member: clavata_MFLUCC_12-0268
+
+Group: colombiensis
+Pairs: No pairs found. Only one member: colombiensis_CBS_118553
+
+Group: cyclobalanopsidis
+Sequence 1: cyclobalanopsidis_CFCC_54328
+Sequence 2: cyclobalanopsidis_CFCC_55891
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: diploclisiae
+Sequence 1: diploclisiae_CBS_115449
+Sequence 2: diploclisiae_CBS_115585
+Lowest Identity Percentage in this group: 99.9298%
+
+Group: diversiseta
+Pairs: No pairs found. Only one member: diversiseta_MFLUCC_12-0287
+
+Group: dilucida
+Sequence 1: dilucida_LC3232
+Sequence 2: dilucida_LC8184
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: disseminata
+Sequence 1: disseminata_CBS_118552
+Sequence 2: disseminata_CBS_143904
+Lowest Identity Percentage in this group: 99.7895%
+
+Group: ericacearum
+Pairs: No pairs found. Only one member: ericacearum_IFRDCC_2439
+
+Group: formosana
+Sequence 1: formosana_NTUCC_17-009
+Sequence 2: formosana_NTUCC_17-010
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: foliicola
+Sequence 1: foliicola_CFCC_54440
+Sequence 2: foliicola_CFCC_57359
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: furcata
+Sequence 1: furcata_MFLUCC_12-0054
+Sequence 2: furcata_LC6303
+Lowest Identity Percentage in this group: 99.9297%
+
+Group: gaultheria
+Pairs: No pairs found. Only one member: gaultheria_IFRD_411-014
+
+Group: gibbosa
+Sequence 1: gibbosa_NOF_3175
+Sequence 2: gibbosa_NOF_3176
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: grevilleae
+Pairs: No pairs found. Only one member: grevilleae_CBS_114127
+
+Group: guangxiensis
+Sequence 1: guangxiensis_CFCC_54308b
+Sequence 2: guangxiensis_CFCC_54300
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: guizhouensis
+Sequence 1: guizhouensis_CFCC_54803b
+Sequence 2: guizhouensis_CFCC_57364
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: hawaiiensis
+Pairs: No pairs found. Only one member: hawaiiensis_CBS_114491
+
+Group: hispanica
+Sequence 1: hispanica_CBS_115391
+Sequence 2: hispanica_NTUPPMCC_18-162
+Lowest Identity Percentage in this group: 99.6923%
+
+Group: hollandica
+Pairs: No pairs found. Only one member: hollandica_CBS_265.33
+
+Group: humus_1
+Pairs: No pairs found. Only one member: humus_CBS_115450
+
+Group: humus_2
+Pairs: No pairs found. Only one member: humus_CBS_336.97
+
+Group: inflexa
+Pairs: No pairs found. Only one member: inflexa_MLFUCC_12-0270
+
+Group: intermedia
+Pairs: No pairs found. Only one member: intermedia_MLFUCC_12-0259
+
+Group: jesteri
+Pairs: No pairs found. Only one member: jesteri_MFLUCC_12-0279
+
+Group: iangxiensis
+Sequence 1: jiangxiensis_LC4242
+Sequence 2: jiangxiensis_LC4399
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: jinchaghensis
+Sequence 1: jinchaghensis_LC8190
+Sequence 2: jinchaghensis_LC6636
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: kenyana+trachicarpicola
+Sequence 1: kenyana_CBS_442.67
+Sequence 2: kenyana_CBS_911.96
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: knightiae
+Sequence 1: knightiae_CBS_111963
+Sequence 2: knightiae_CBS_114138
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: leucadendri
+Pairs: No pairs found. Only one member: leucadendri_CBS_121417
+
+Group: linearis
+Pairs: No pairs found. Only one member: linearis_MFLUCC_12-0271
+
+Group: lithocarpi
+Sequence 1: lithocarpi_CFCC_55100
+Sequence 2: lithocarpi_CFCC_55893
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: longiappendiculata
+Pairs: No pairs found. Only one member: longiappendiculata_LC3013
+
+Group: lushanensis
+Sequence 1: lushanensis_LC4344
+Sequence 2: lushanensis_LC8182
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: malayana
+Pairs: No pairs found. Only one member: malayana_CBS_102220
+
+Group: monochaeta
+Sequence 1: monochaeta_CBS_144.97
+Sequence 2: monochaeta_CBS_440.83
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: manyueyuanani
+Sequence 1: manyueyuanani_NTUPPMCC_18-165
+Sequence 2: manyueyuanani_NTUPPMCC_22-012
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: nanjingensis
+Pairs: No pairs found. Only one member: nanjingensis_CFCC_53882
+
+Group: neglecta
+Pairs: No pairs found. Only one member: neglecta_TAP1100
+
+Group: neolitseae
+Sequence 1: neolitseae_NTUCC_17-011
+Sequence 2: neolitseae_CFCC_54590
+Lowest Identity Percentage in this group: 99.8974%
+
+Group: novae-hollandiae
+Pairs: No pairs found. Only one member: novae-hollandiae_CBS_130973
+
+Group: oryzae
+Sequence 1: oryzae_CBS_111522
+Sequence 2: oryzae_CBS_171.26
+Lowest Identity Percentage in this group: 99.9300%
+
+Group: pallidotheae
+Pairs: No pairs found. Only one member: pallidotheae_MAFF240993
+
+Group: papuana
+Sequence 1: papuana_CBS_331.96
+Sequence 2: papuana_CBS_887.96
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: parva
+Sequence 1: parva_CBS_265.37
+Sequence 2: parva_CBS_278.35
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: pini
+Sequence 1: pini_CBS_146840
+Sequence 2: pini_CBS_146841
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: photinicola
+Pairs: No pairs found. Only one member: photinicola_GZcc16-0028
+
+Group: pinicola
+Sequence 1: pinicola_KUMCC_19-0183
+Sequence 2: pinicola_KUMCC_19-0203
+Lowest Identity Percentage in this group: 99.9297%
+
+Group: rhaphiolepis
+Sequence 1: rhaphiolepis_SAUCC367701
+Sequence 2: rhaphiolepis_SAUCC367702
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: rhizophorae
+Sequence 1: rhizophorae_MFLUCC_17-0416
+Sequence 2: rhizophorae_MFLUCC_17-0417
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: rhododendri
+Pairs: No pairs found. Only one member: rhododendri_OPO_086
+
+Group: rhodomyrtus_1
+Pairs: No pairs found. Only one member: rhodomyrtus_HGU4230
+
+Group: rhodomyrtus_2
+Sequence 1: rhodomyrtus_CFCC_54733
+Sequence 2: rhodomyrtus_CFCC_55052
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: rosea
+Sequence 1: rosea_MFLUCC_12-0258
+Sequence 2: rosea_GUCC_195257
+Lowest Identity Percentage in this group: 99.7660%
+
+Group: scoparia
+Sequence 1: scoparia_CBS296.58
+Sequence 2: scoparia_CBS_176.25
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: shaanxiensis
+Sequence 1: shaanxiensis_CFCC_54958
+Sequence 2: shaanxiensis_CFCC_57356
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: shorea
+Pairs: No pairs found. Only one member: shorea_MFLUCC_12-0314
+
+Group: silvicola
+Sequence 1: silvicola_CFCC_55296
+Sequence 2: silvicola_CFCC_54915
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: sonneratiae
+Sequence 1: sonneratiae_CFCC_57393
+Sequence 2: sonneratiae_CFCC_57394
+Lowest Identity Percentage in this group: 99.2364%
+
+Group: spathuappendiculata
+Pairs: No pairs found. Only one member: spathuappendiculata_CBS_144035
+
+Group: spathulata
+Pairs: No pairs found. Only one member: spathulata_CBS_356.86
+
+Group: telopeae
+Sequence 1: telopeae_CBS_114137
+Sequence 2: telopeae_CBS_114161
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: terricola
+Pairs: No pairs found. Only one member: terricola_CBS_141.69
+
+Group: thailamdica
+Sequence 1: thailamdica_MFLUCC_17-1616
+Sequence 2: thailamdica_MFLUCC_17-1617
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: unicolor
+Pairs: No pairs found. Only one member: unicolor_MFLUCC_12-0275
+
+Group: yangligensis
+Sequence 1: yangligensis_LC3412
+Sequence 2: yangligensis_LC4553
+Lowest Identity Percentage in this group: 99.8158%
+
+
+Highest Identity Percentages for each query sequence:
+
+/////////////Result of TAP18N011///////////////
+Query Sequence: TAP18N011
+The sequence TAP18N011 is identical to kenyana_CBS_442.67 with 100% identity.
+Group of the sequence: kenyana+trachicarpicola

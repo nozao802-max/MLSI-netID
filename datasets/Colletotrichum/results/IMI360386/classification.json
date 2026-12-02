@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "IMI360386",
+    "best_match_id": "nymphaeae_CBS_112992",
+    "best_identity_pct": 99.4281,
+    "best_match_group": "nymphaeae",
+    "group_min_identity_pct": 99.2358,
+    "assigned_group": "nymphaeae",
+    "note": "Identity 99.4281% is within nymphaeae's intra-group range (min 99.2358%).",
+    "top_matches": [
+      {
+        "id": "nymphaeae_CBS_112992",
+        "identity_pct": 99.4281,
+        "group": "nymphaeae"
+      },
+      {
+        "id": "nymphaeae_CBS_129945",
+        "identity_pct": 99.3282,
+        "group": "nymphaeae"
+      },
+      {
+        "id": "nymphaeae_CBS_126507",
+        "identity_pct": 99.2934,
+        "group": "nymphaeae"
+      }
+    ]
+  }
+]

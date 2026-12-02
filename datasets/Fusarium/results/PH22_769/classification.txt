@@ -1,0 +1,106 @@
+Group: callistephi
+Sequence 1: callistephi_CBS187.53
+Sequence 2: callistephi_CBS115423
+Lowest Identity Percentage in this group: 99.2052%
+
+Group: carminascens
+Sequence 1: carminascens_CBS144739
+Sequence 2: carminascens_CBS144741
+Lowest Identity Percentage in this group: 99.8359%
+
+Group: contaminatum
+Sequence 1: contaminatum_CBS111552
+Sequence 2: contaminatum_CBS114899
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: cugenangense
+Sequence 1: cugenangense_CBS130304
+Sequence 2: cugenangense_CBS130308
+Lowest Identity Percentage in this group: 99.8621%
+
+Group: curvatum
+Sequence 1: curvatum_CBS247.61
+Sequence 2: curvatum_CBS238.94
+Lowest Identity Percentage in this group: 99.7549%
+
+Group: duoseptatum
+Pairs: No pairs found. Only one member: duoseptatum_CBS102026
+
+Group: elaeidis
+Sequence 1: elaeidis_CBS217.49
+Sequence 2: elaeidis_CBS218.49
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: fabacearum
+Sequence 1: fabacearum_CBS144742
+Sequence 2: fabacearum_CBS144743
+Lowest Identity Percentage in this group: 99.8640%
+
+Group: glycines
+Sequence 1: glycines_CBS176.33
+Sequence 2: glycines_CBS214.49
+Lowest Identity Percentage in this group: 99.8191%
+
+Group: gossypinum
+Sequence 1: gossypinum_CBS116611
+Sequence 2: gossypinum_CBS116612
+Lowest Identity Percentage in this group: 99.8359%
+
+Group: hoodiae
+Pairs: No pairs found. Only one member: hoodiae_CBS132474
+
+Group: languescens
+Sequence 1: languescens_CBS645.78
+Sequence 2: languescens_CBS646.78
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: libertatis
+Sequence 1: libertatis_CBS144748
+Sequence 2: libertatis_CBS144749
+Lowest Identity Percentage in this group: 99.7523%
+
+Group: nirenbergiae
+Sequence 1: nirenbergiae_CBS129.24
+Sequence 2: nirenbergiae_CBS840.88
+Lowest Identity Percentage in this group: 99.6477%
+
+Group: odoratissimum
+Sequence 1: odoratissimum_PH22-1203
+Sequence 2: odoratissimum_PH22-986
+Lowest Identity Percentage in this group: 99.6973%
+
+Group: oxysporum
+Sequence 1: oxysporum_CBS221.49
+Sequence 2: oxysporum_CBS144134
+Lowest Identity Percentage in this group: 99.5077%
+
+Group: pharetrum
+Sequence 1: pharetrum_CPC25822
+Sequence 2: pharetrum_CBS144750
+Lowest Identity Percentage in this group: 99.8313%
+
+Group: trachichlamydosporum
+Sequence 1: trachichlamydosporum_CBS144751
+Sequence 2: trachichlamydosporum_PH22-658
+Lowest Identity Percentage in this group: 99.9715%
+
+Group: triseptatum
+Sequence 1: triseptatum_CBS102028
+Sequence 2: triseptatum_CBS116619
+Lowest Identity Percentage in this group: 99.6373%
+
+Group: veterinarium
+Sequence 1: veterinarium_CBS177.31
+Sequence 2: veterinarium_CBS109898
+Lowest Identity Percentage in this group: 100.0000%
+
+
+Highest Identity Percentages for each query sequence:
+
+/////////////Result of PH22_769///////////////
+Query Sequence: PH22_769
+The closest Sequence: elaeidis_CBS217.49
+Identity Percentage: 99.8596%
+Group of the closest sequence: elaeidis
+Group name that PH22_769 belongs to: no group
+If the query does not belong to a group (no group), please confirm phylogenetic relationships through phylogenetic analysis.

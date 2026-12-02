@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "DAOMC226439",
+    "best_match_id": "vaccaeorum_CBS_135119",
+    "best_identity_pct": 98.9411,
+    "best_match_group": "vaccaeorum",
+    "group_min_identity_pct": 97.9578,
+    "assigned_group": "vaccaeorum",
+    "note": "Identity 98.9411% is within vaccaeorum's intra-group range (min 97.9578%).",
+    "top_matches": [
+      {
+        "id": "vaccaeorum_CBS_135119",
+        "identity_pct": 98.9411,
+        "group": "vaccaeorum"
+      },
+      {
+        "id": "vaccaeorum_CBS_148.83*",
+        "identity_pct": 98.9302,
+        "group": "vaccaeorum"
+      },
+      {
+        "id": "vaccaeorum_SGS32S_105",
+        "identity_pct": 97.7806,
+        "group": "vaccaeorum"
+      }
+    ]
+  }
+]

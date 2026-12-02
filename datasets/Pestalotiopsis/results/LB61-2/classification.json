@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "LB61-2",
+    "best_match_id": "chamaeropis_CBS_186.71",
+    "best_identity_pct": 99.9058,
+    "best_match_group": "chamaeropis",
+    "group_min_identity_pct": 99.9058,
+    "assigned_group": "chamaeropis",
+    "note": "Identity 99.9058% is within chamaeropis's intra-group range (min 99.9058%).",
+    "top_matches": [
+      {
+        "id": "chamaeropis_CBS_186.71",
+        "identity_pct": 99.9058,
+        "group": "chamaeropis"
+      },
+      {
+        "id": "chamaeropis_CBS_237.38",
+        "identity_pct": 99.9058,
+        "group": "chamaeropis"
+      },
+      {
+        "id": "chamaeropis_CBS_113604",
+        "identity_pct": 99.8117,
+        "group": "chamaeropis"
+      }
+    ]
+  }
+]

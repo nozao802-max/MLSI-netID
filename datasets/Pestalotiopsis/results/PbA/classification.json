@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "PbA",
+    "best_match_id": "biciliata_CBS_790.68",
+    "best_identity_pct": 99.8117,
+    "best_match_group": "biciliata",
+    "group_min_identity_pct": 99.6953,
+    "assigned_group": "biciliata",
+    "note": "Identity 99.8117% is within biciliata's intra-group range (min 99.6953%).",
+    "top_matches": [
+      {
+        "id": "biciliata_CBS_790.68",
+        "identity_pct": 99.8117,
+        "group": "biciliata"
+      },
+      {
+        "id": "biciliata_CBS_124463",
+        "identity_pct": 99.6011,
+        "group": "biciliata"
+      },
+      {
+        "id": "biciliata_CBS_236.38",
+        "identity_pct": 99.507,
+        "group": "biciliata"
+      }
+    ]
+  }
+]

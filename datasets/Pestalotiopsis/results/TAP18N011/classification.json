@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "TAP18N011",
+    "best_match_id": "kenyana_CBS_442.67",
+    "best_identity_pct": 100.0,
+    "best_match_group": "kenyana+trachicarpicola",
+    "group_min_identity_pct": 100.0,
+    "assigned_group": "kenyana+trachicarpicola",
+    "note": "Identical (100%) to reference kenyana_CBS_442.67.",
+    "top_matches": [
+      {
+        "id": "kenyana_CBS_442.67",
+        "identity_pct": 100.0,
+        "group": "kenyana+trachicarpicola"
+      },
+      {
+        "id": "kenyana_CBS_911.96",
+        "identity_pct": 100.0,
+        "group": "kenyana+trachicarpicola"
+      },
+      {
+        "id": "trachicarpicola_OP068",
+        "identity_pct": 100.0,
+        "group": "kenyana+trachicarpicola"
+      }
+    ]
+  }
+]

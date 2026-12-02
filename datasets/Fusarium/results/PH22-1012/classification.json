@@ -1,0 +1,28 @@
+[
+  {
+    "query_id": "PH22-1012",
+    "best_match_id": "triseptatum_CBS258.50",
+    "best_identity_pct": 99.8492,
+    "best_match_group": "triseptatum",
+    "group_min_identity_pct": 99.6373,
+    "assigned_group": "triseptatum",
+    "note": "Identity 99.8492% is within triseptatum's intra-group range (min 99.6373%).",
+    "top_matches": [
+      {
+        "id": "triseptatum_CBS258.50",
+        "identity_pct": 99.8492,
+        "group": "triseptatum"
+      },
+      {
+        "id": "triseptatum_CBS102028",
+        "identity_pct": 99.7474,
+        "group": "triseptatum"
+      },
+      {
+        "id": "triseptatum_CBS116619",
+        "identity_pct": 99.7276,
+        "group": "triseptatum"
+      }
+    ]
+  }
+]

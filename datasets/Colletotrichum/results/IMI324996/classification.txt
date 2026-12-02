@@ -1,0 +1,144 @@
+Group: acerbum
+Pairs: No pairs found. Only one member: acerbum_CBS_128530
+
+Group: acutatum
+Sequence 1: acutatum_CBS_144.29
+Sequence 2: acutatum_CBS_112759
+Lowest Identity Percentage in this group: 99.3891%
+
+Group: australe
+Sequence 1: australe_CBS_116478
+Sequence 2: australe_CBS_131325
+Lowest Identity Percentage in this group: 99.9659%
+
+Group: brisbanense
+Pairs: No pairs found. Only one member: brisbanense_CBS_292.67
+
+Group: chrysanthemi
+Sequence 1: chrysanthemi_IMI_364540
+Sequence 2: chrysanthemi_CBS_126518
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: cosmi
+Pairs: No pairs found. Only one member: cosmi_CBS_853.73
+
+Group: costaricense
+Sequence 1: costaricense_CBS_330.75*
+Sequence 2: costaricense_CBS_211.78
+Lowest Identity Percentage in this group: 99.7563%
+
+Group: cuscutae
+Pairs: No pairs found. Only one member: cuscutae_IMI_304802
+
+Group: fioriniae
+Sequence 1: fioriniae_IMI_363003
+Sequence 2: fioriniae_CBS_127601
+Lowest Identity Percentage in this group: 99.1466%
+
+Group: godetiae
+Sequence 1: godetiae_IMI_351589
+Sequence 2: godetiae_CBS_127561
+Lowest Identity Percentage in this group: 99.1103%
+
+Group: guajavae
+Pairs: No pairs found. Only one member: guajavae_IMI_350839
+
+Group: indonesiense
+Pairs: No pairs found. Only one member: indonesiense_CBS_127551
+
+Group: johnstonii
+Sequence 1: johnstonii_IMI_357027
+Sequence 2: johnstonii_CBS_128532
+Lowest Identity Percentage in this group: 99.9381%
+
+Group: kinghornii
+Pairs: No pairs found. Only one member: kinghornii_CBS_198.35*
+
+Group: laticiphilum
+Sequence 1: laticiphilum_CBS_112989
+Sequence 2: laticiphilum_CBS_129827
+Lowest Identity Percentage in this group: 99.7197%
+
+Group: limetticola
+Pairs: No pairs found. Only one member: limetticola_CBS_114.14*
+
+Group: lupini
+Sequence 1: lupini_CBS_129944
+Sequence 2: lupini_CBS_466.76
+Lowest Identity Percentage in this group: 99.6416%
+
+Group: melonis
+Pairs: No pairs found. Only one member: melonis_CBS_159.84*
+
+Group: nagasakiense
+Sequence 1: nagasakiense_TAP19T010
+Sequence 2: nagasakiense_TAP19T026
+Lowest Identity Percentage in this group: 98.9870%
+
+Group: nymphaeae
+Sequence 1: nymphaeae_CBS_127612
+Sequence 2: nymphaeae_CBS_119294
+Lowest Identity Percentage in this group: 99.2358%
+
+Group: orchidophilum
+Sequence 1: orchidophilum_CBS_631.80
+Sequence 2: orchidophilum_CBS_119291
+Lowest Identity Percentage in this group: 99.8235%
+
+Group: paxtonii
+Sequence 1: paxtonii_CBS_502.97
+Sequence 2: paxtonii_IMI_165753
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: phormii
+Sequence 1: phormii_CBS_118191
+Sequence 2: phormii_CBS_118194
+Lowest Identity Percentage in this group: 99.7233%
+
+Group: pseudoacutatum
+Pairs: No pairs found. Only one member: pseudoacutatum_CBS_436.77*
+
+Group: pyricola
+Pairs: No pairs found. Only one member: pyricola_CBS_128531
+
+Group: rhombiforme
+Sequence 1: rhombiforme_CBS_129953
+Sequence 2: rhombiforme_CBS_131322
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: salicis
+Sequence 1: salicis_CBS_129356
+Sequence 2: salicis_CBS_191.56
+Lowest Identity Percentage in this group: 99.7035%
+
+Group: scovillei
+Sequence 1: scovillei_CBS_126529
+Sequence 2: scovillei_CBS_126530
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: simmondsii
+Sequence 1: simmondsii_CBS_294.67
+Sequence 2: simmondsii_CBS_111531
+Lowest Identity Percentage in this group: 99.5610%
+
+Group: sloanei
+Pairs: No pairs found. Only one member: sloanei_IMI_364297
+
+Group: tamarilloi
+Sequence 1: tamarilloi_CBS_129814
+Sequence 2: tamarilloi_CBS_129811
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: walleri
+Pairs: No pairs found. Only one member: walleri_CBS_125472
+
+
+Highest Identity Percentages for each query sequence:
+
+/////////////Result of IMI324996///////////////
+Query Sequence: IMI324996
+The closest Sequence: fioriniae_CBS_129932
+Identity Percentage: 99.9543%
+Group of the closest sequence: fioriniae
+Group name that IMI324996 belongs to: fioriniae
+If the query does not belong to a group (no group), please confirm phylogenetic relationships through phylogenetic analysis.

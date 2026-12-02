@@ -1,0 +1,143 @@
+Group: aurantiaca
+Sequence 1: aurantiaca_CGMCC_3.18130*
+Sequence 2: aurantiaca_LC7034
+Lowest Identity Percentage in this group: 99.4106%
+
+Group: bambusae
+Sequence 1: bambusae_CGMCC_3.18327*
+Sequence 2: bambusae_LC7245
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: brasiliensis
+Sequence 1: brasiliensis_CMM_1214*
+Sequence 2: brasiliensis_CMM_1217
+Lowest Identity Percentage in this group: 99.1278%
+
+Group: camelliae-sinensis
+Sequence 1: camelliaesinensis_CGMCC_3.18125*
+Sequence 2: camelliaesinensis_LC_6304
+Lowest Identity Percentage in this group: 99.8153%
+
+Group: chinensis
+Sequence 1: chinensis_LC6851
+Sequence 2: chinensis_CGMCC_3.18127*
+Lowest Identity Percentage in this group: 99.8935%
+
+Group: covidalis
+Sequence 1: covidalis_CGMCC_3.20538*
+Sequence 2: covidalis_LC2725
+Lowest Identity Percentage in this group: 99.1484%
+
+Group: endophytica
+Sequence 1: endophytica_URM8712
+Sequence 2: endophytica_URM8462
+Lowest Identity Percentage in this group: 99.8246%
+
+Group: falsivesicularis
+Sequence 1: falsivesicularis_CGMCC_3.19678*
+Sequence 2: falsivesicularis_LC13553
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: globospora
+Sequence 1: globospora_CGMCC_3.20539*
+Sequence 2: globospora_LC15839
+Lowest Identity Percentage in this group: 99.8862%
+
+Group: gorlenkoana
+Pairs: No pairs found. Only one member: gorlenkoana_CBS_480.73*
+
+Group: guangdongensis
+Pairs: No pairs found. Only one member: guangdongensis_CFCC:53917*
+
+Group: guilinensis
+Sequence 1: guilinensis_LC7301
+Sequence 2: guilinensis_CGMCC_3.18124*
+Lowest Identity Percentage in this group: 99.8158%
+
+Group: hainanensis
+Sequence 1: hainanensis_URM8715
+Sequence 2: hainanensis_URM8717
+Lowest Identity Percentage in this group: 99.5141%
+
+Group: lacticolonia
+Sequence 1: lacticolonia_CGMCC_3.18123*
+Sequence 2: lacticolonia_URM8713
+Lowest Identity Percentage in this group: 99.4351%
+
+Group: manihoticola
+Pairs: No pairs found. Only one member: manihoticola_URM8461
+
+Group: musae
+Sequence 1: musae_CBS_319.34*
+Sequence 2: musae_LC6385
+Lowest Identity Percentage in this group: 99.7224%
+
+Group: oryzae
+Sequence 1: oryzae_LC2724
+Sequence 2: oryzae_LC4265
+Lowest Identity Percentage in this group: 99.9005%
+
+Group: osmanthi
+Sequence 1: osmanthi_CGMCC_3.18126*
+Sequence 2: osmanthi_LC4487
+Lowest Identity Percentage in this group: 98.9812%
+
+Group: pernambucoensis
+Sequence 1: pernambucoensis_URM8711
+Sequence 2: pernambucoensis_URM8463
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: philosophiaedoctoris
+Pairs: No pairs found. Only one member: philosophiaedoctoris_CGMCC_3.20540*
+
+Group: pyriformis
+Sequence 1: pyriformis_CGMCC_3.18122*
+Sequence 2: pyriformis_URM8716
+Lowest Identity Percentage in this group: 99.8209%
+
+Group: rubi
+Pairs: No pairs found. Only one member: rubi_LC2698*
+
+Group: saccharicola
+Pairs: No pairs found. Only one member: saccharicola_LC12057
+
+Group: sacchariofficinarum
+Sequence 1: sacchariofficinarum_CGMCC_3.19335*
+Sequence 2: sacchariofficinarum_LC13531
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: singularis
+Sequence 1: singularis_CGMCC_3.19334*
+Sequence 2: singularis_LC12068
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: sphaerica
+Sequence 1: sphaerica_LC2839
+Sequence 2: sphaerica_LC2840
+Lowest Identity Percentage in this group: 99.8264%
+
+Group: vesicularis
+Sequence 1: vesicularis_LC0322
+Sequence 2: vesicularis_CGMCC_3.18128*
+Lowest Identity Percentage in this group: 99.9079%
+
+Group: vesicularifera
+Sequence 1: vesicularifera_CGMCC_3.19333*
+Sequence 2: vesicularifera_URM8718
+Lowest Identity Percentage in this group: 100.0000%
+
+Group: zimmermanii
+Sequence 1: zimmermanii_CBS_290.62*
+Sequence 2: zimmermanii_CBS_984.69
+Lowest Identity Percentage in this group: 99.7389%
+
+
+Highest Identity Percentages for each query sequence:
+
+/////////////Result of TAP24N107///////////////
+Query Sequence: TAP24N107
+The closest Sequence: sphaerica_LC2839
+Identity Percentage: 99.0456%
+Group of the closest sequence: sphaerica
+Group name that TAP24N107 belongs to: no group
+If the query does not belong to a group (no group), please confirm phylogenetic relationships through phylogenetic analysis.
