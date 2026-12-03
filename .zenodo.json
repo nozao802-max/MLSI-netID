@@ -1,0 +1,25 @@
+{
+  "title": "MLSI-netID: a biological identification system based on multi-locus sequence identity networks",
+  "description": "<p>MLSI-netID (Multi-Locus Sequence Identity Network Identification) assigns a query individual to a reference group (clique group) using a group-specific threshold derived from multi-locus sequence identity.</p><p>This archive contains the program (MLSI-netID.py), the five reference datasets (<i>Colletotrichum acutatum</i> species complex, <i>Fusarium oxysporum</i> species complex, <i>Nigrospora</i>, <i>Penicillium</i> section <i>Exilicaulis</i>, and <i>Pestalotiopsis</i>), the query sequences, the output of each run, and the trimmed concatenated alignments used for the maximum likelihood analyses.</p>",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Nozawa, Shunsuke",
+      "affiliation": "Tamagawa University; Fukushima Institute for Research, Education and Innovation"
+    },
+    {
+      "name": "Watanabe, Kyoko",
+      "affiliation": "Tamagawa University"
+    }
+  ],
+  "keywords": [
+    "MLSI-netID",
+    "fungal identification",
+    "clique group",
+    "multi-locus sequence identity",
+    "DNA barcoding",
+    "phylogenetic alignment"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}

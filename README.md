@@ -146,6 +146,7 @@ MLSI-netID/
 ├── MLSI-netID.py
 ├── README.md
 ├── LICENSE
+├── phylogeny/              trimmed alignments used for the ML analyses
 └── datasets/
     ├── Colletotrichum/
     ├── Fusarium/
@@ -183,6 +184,20 @@ For *Colletotrichum*, CHS and HIS denote the chitin synthase 1 (CHS-1) and histo
 1. Run `python MLSI-netID.py` from the top folder of this repository.
 2. When prompted, give `datasets/<Dataset>/reference/tag.txt`, the number of loci, and, for each locus, its name (as in the table above), `reference/ref<LOCUS>.fasta`, and `queries/<Strain>/query<LOCUS>.fasta`.
 3. Compare the new `results_YYYYMMDD_HHMMSS/` folder with `datasets/<Dataset>/results/<Strain>/`. The identity values and the classification should be the same. (Results can differ slightly if a different MAFFT version produces a different alignment.)
+
+## Phylogenetic alignments
+
+The `phylogeny/` folder contains the trimmed, concatenated multi-locus alignments used for the maximum likelihood analyses that were compared with the MLSI-netID results. Each file includes the reference strains, the outgroup, and the four query strains of its dataset.
+
+| File | Loci | Sequences | Aligned length (bp) |
+|---|---|---|---|
+| `phylogeny/Colletotrichum/concatenated_alignment.fasta` | ITS, GAPDH, CHS-1, HIS3, ACT, TUB | 141 | 2,240 |
+| `phylogeny/Fusarium/concatenated_alignment.fasta` | CMD, RPB2, TEF, TUB | 56 | 2,355 |
+| `phylogeny/Nigrospora/concatenated_alignment.fasta` | ITS, TEF, TUB | 64 | 1,148 |
+| `phylogeny/Penicillium/concatenated_alignment.fasta` | CAM, RPB2, TUB | 101 | 1,084 |
+| `phylogeny/Pestalotiopsis/concatenated_alignment.fasta` | ITS, TEF, TUB | 156 | 1,176 |
+
+These alignments differ from the MAFFT alignments in `datasets/<Dataset>/results/`, which are produced by MLSI-netID itself and are not trimmed. Asterisks (*) after strain names indicate ex-type strains.
 
 ## License
 
